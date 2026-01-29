@@ -1,0 +1,48 @@
+<!-- 1767702075500 -->
+<html>
+
+<head>
+    <script src="./patch/_cloner-v3-40.js"></script>
+<script src="./patch/_cloner-monitor-v1-20.js?/poki=ubg6/tiger-tank/"></script>
+<script src="./patch/poki/_cloner.js"></script>
+
+	<script src="./patch/poki/scripts/v2/poki-sdk.js?https://game-cdn.poki.com/scripts/v2/poki-sdk.js"></script>
+    <title>Tiger Tank</title>
+    <meta charset='utf-8' />
+    <meta name='renderer' content='webkit' />
+    <meta name='viewport' content='width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no'/>
+    <meta name='apple-mobile-web-app-capable' content='yes' />
+    <meta name='full-screen' content='true' />
+    <meta name='x5-fullscreen' content='true' />
+    <meta name='360-fullscreen' content='true' />
+    <meta name='laya' screenorientation='landscape' />
+    <meta http-equiv='expires' content='0' />
+    <meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1' />
+    <meta http-equiv='expires' content='0' />
+    <meta http-equiv='Cache-Control' content='no-siteapp' />
+</head>
+
+<body style= "margin: 0px; padding: 0px; overflow: hidden;">
+    <script type="text/javascript">
+        function loadLib(url) {
+            var script = document.createElement("script");
+            script.async = false;
+            script.src = url;
+            document.body.appendChild(script);
+        }
+
+        document.onclick = function(){
+            window.focus();
+        }
+
+        window.addEventListener('keydown', ev => {
+            if (['ArrowDown', 'ArrowUp',' '].includes(ev.key)) {
+                ev.preventDefault();
+            }
+        });
+        window.addEventListener('wheel', ev => ev.preventDefault(), { passive: false });
+    </script>
+    <script type="text/javascript" src="index.js"></script>
+</body>
+
+</html>
